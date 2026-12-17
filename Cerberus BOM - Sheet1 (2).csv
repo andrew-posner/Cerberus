@@ -1,0 +1,35 @@
+Name/Part,Use/s,Quantity,Cost,Description,Link
+Meishel 2.0 130 2S,Flywheel Motors,2,$3.49,100 - 120 fps brushed motor,https://outofdarts.com/products/meishel-2-0-130-2s-motor-for-nerf-blasters?_pos=5&_sid=111e82790&_ss=r
+Worker Smooth Flywheels,Flywheel,2,$8.99,42.5mm Dia,https://outofdarts.com/products/worker-425-smooth-flywheels-no-grain-pair?_pos=2&_sid=ebd8e88c8&_ss=r
+Adventure Force Maxim Pro Single-Stage Flywheel Cage,Flywheel Cage,1,PRINTED,Using low crush version - 43 mm,https://www.printables.com/model/1897241-adventure-force-maxim-pro-single-stage-flywheel-ca
+N20 Metal Micro Gear Reduction Motors,Pusher Motor,1,$20.69,"Using for pusher rod -  6v, 300 rpm",https://www.amazon.com/MECCANIXITY-Encoder-Gearbox-Electric-Reduction/dp/B0F8NH5JWP/
+DRV8833,Pusher Motor Driver ,"6 (good bundle, 5 extras)",$7.99,Input voltage: 3~10V,https://www.amazon.com/WWZMDiB-DRV8833-Driver-Controller-Bridge/dp/B0DB8CX8LK/
+Micro Limit Switch,Push Rod End Stop Detector,20 pc,$5.99,Detects when pusher is back.,https://www.amazon.com/AEDIKO-Switch-KW12-3-Normally-Roller/dp/B0HHHYC6NQ/
+ESP32-S3,Controller,3 (one extra),$26.99,"One is aim and power control, other is firing and camera control. 8mb PSRAM",https://www.amazon.com/Dual-core-Supported-Efficiency-Interface-Robotics/dp/B0DJ6NQFKX/?th=1
+OV2640 Camera Module,Camera,1,$11.99,Camera module with pins.,https://www.amazon.com/EC-Buying-Megapixel-Sensing-Support/dp/B0BXDMKDNC/
+0.96 in OLED Display,Screen,"3 (good bundle, 2 extra)",$8.99,I2C,https://www.amazon.com/ELEGOO-Display-Compact-Self-Luminous-Projects/dp/B0D2RMQQHR/
+IRLB8721,Mosfets,"10 (good bundle, 8 extras)",$8.99,For Meishell motors.,https://www.amazon.com/Chanzon-IRLB8721PBF-N-Channel-MOSFET-Transistor/dp/B083TGVFNQ/
+Nema 17 Stepper Motor 42x32mm,Stepper Motor,2,$16.99,For turret 360 degree sweep rotation and drum rotation.,https://www.amazon.com/Stepper-Engraver-Robotics-Mechanical-Lettering/dp/B0FNJJYHGZ/
+TMC2209,Stepper Motor Controllers,2,$13.99,Controls drum mag and turret sideways rotation stepper motors.,https://www.amazon.com/BIGTREETECH-TMC2209-Stepper-Printer-Motherboard/dp/B08SMDY3SQ/
+20KG DS3218 Digital Servo,Tilt Servo,1,$13.99,270 degree turn radius with 135 degree up and down panning,https://www.amazon.com/Yuuhseel-Digital-Waterproof-Mechanical-Fittings/dp/B0GL7MB2RX/
+OVONIC 7.4V Lipo,Battery,2 (1 extra),$29.99,7.4V Lipo 2200 mAh 50C with XT60 + TRA Plug,https://www.amazon.com/OVONIC-7-4V-Lipo-Battery-Packs/dp/B0CF9JRPZL/
+Lipo Charger,Battery Charging,1,$16.99,Can charge 2s and 3s lipo,https://www.amazon.com/SSUPCHG-Battery-Charger-Balance-Chargers/dp/B0FPDJP4GK/
+Lipo Bag,Protects Lipo,2 Pack (1 extra),$9.99,Protects against explosions,https://www.amazon.com/dp/B01GCHBQJS?niid=nl_cl_lst_a_1_0&ref_=nl_cl_lst_a_1_0&nrid=34TKPNARW9HCBJWQGMY1
+Fuse Kit,Battery Protection,120 pack,$13.94,Protects battery,https://www.amazon.com/Nilight-Assorted-Inline-Holder-Warranty/dp/B0B24YYYCF/
+1–8S Buzzer Checker,Low Voltage Detector,2 pack (1 extra),$7.92,Protects Lipo against votage cutoff,http://amazon.com/VKLSVAN-Battery-Detector-Adjustable-Indicator/dp/B0DPYYX4Y9/
+AS5600 Magnetic Encoder Kit (includes magnets),Pan and Sweep homing,4 pack (2 extra),$9.99,Mounting magnet on side of cannon for accurate pan angle sensing.,https://www.amazon.com/WWZMDiB-Measurement-Module%EF%BC%8CMainly-Information-Progressive/dp/B0CM3C8KFT/
+TCA9548A,Encoder I2C Multiplexer,1,$4.34,Makes it so two encoders can share I2C,https://www.amazon.com/TCA9548A-TCA9548-Multi-Channel-Expansion-Development/dp/B0D548D1JN/
+KCD4,On/Off Toggle,5 pack (4 extra),$9.99,"Turns whole sentry on and off, 20A 125VAC, 16A 250VAC",https://www.amazon.com/VEXUNGA-Rocker-Position-Switches-Appliances/dp/B0CSK64PY2/
+"Adjustable Buck Converters: 3.0-40V to 1.5-35V, max 3A",5V step down,5 pack ( 2 extra),$6.98,"To convert 7.4v to 5v for esp32s3s, 7.4v to 6v for N20, and 7.4v to 6.8v for servo",https://www.amazon.com/Seloky-Converter-Adjustable-Electronic-Stabilizer/dp/B0DBVYP91F/
+XT-60 Connectors,Battery Connectors,4 Pack (2 extras),$6.99,Connects battery to components,https://www.amazon.com/Padarsey-Connector-Female-Housing-Silicon/dp/B07BF8154S/
+SR560,Flyback Diode,30 pack (many extras),$6.99,for motors,https://www.amazon.com/BOJACK-Schottky-Barrier-Rectifier-DO-201AD/dp/B07XDJGDQP/
+Variety of Resistors (Metal Film),Resistors,Variety of types ,$6.99,Variety of uses,https://www.amazon.com/LuminologyPro-1000-Piece-Resistor-25-Value-1%CE%A9-1M%CE%A9/dp/B0F4P352BB/
+Variety of Capacitors (Electrolytic),Capacitors,Variety of types ,$9.99,Variety of uses,https://www.amazon.com/ALLECIN-Electrolytic-Capacitor-Assortment-Kit/dp/B0C1VBXCQM/
+100 nf Capacitors (Ceramic),Capacitors ,100 pc,$6.28,For 100 nF decoupling,https://www.amazon.com/Capacitors-Multilayer-Monolithic-Capacitor-Ceramics/dp/B0G49C758F/
+Lazy Susan Base,360 turn support,1,$12.49,Supports weight of turret and help nema rotate ,https://www.amazon.com/BlueCatELE-Bearing-Rotating-Turntable-Granite/dp/B08GZ3DC5N/
+18 AWG Wire,Power Wires,1 spool,$7.99,For power connections,amazon.com/Automotive-Flexible-Security-Stranded-Electrical/dp/B0CKR35SX5/
+22 AWG Wire,Data Wires,2 spools,$5.67,For data connections,https://www.amazon.com/Flexible-Electrical-Extension-Stranded-Automotive/dp/B0D12SP8JT/
+Heat Shrink Kit,Wire Protection ,400 pc kit,$13.99,Protects bare wire,https://www.amazon.com/Eventronic-Heat-Shrink-Tubing-Kit-3/dp/B0BVVMCY86/
+M3 Screw Kit,Structural Connections,430 pc kit,$12.99,"Assortement of sizes, hex bolt ",https://www.amazon.com/Ktehloy-Threaded-Printing-Components-M3x4x5mm/dp/B0CLKCQ2SH/
+Heat Set Inserts,Screw Holes,120 pc kit,$8.99,Brass m3 heat set inserts for machine screws,https://www.amazon.com/Fgruh-750PCS-Assortment-Washers-Assorted/dp/B0FGV5FCBN/
+Screw Terminal Kit,Power Connections,102 pc kit,$9.99,"2.54 and 5.08 size screw terminals, 2*1 and 3*1",https://www.amazon.com/JSZAAHZ-Terminal-Connectors-Breadboard-Electronics/dp/B0H41RQ3LH/
